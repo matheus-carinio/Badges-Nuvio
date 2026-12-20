@@ -366,7 +366,7 @@
       "borderColor": "#a1a1a1",
       "textColor": "#0B0B0B",
       "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/dolby-vision.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/dolby-vision-2.png?raw=true",
       "isEnabled": true,
       "groupId": "gv"
     },
