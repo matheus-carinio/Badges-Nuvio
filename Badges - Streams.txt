@@ -455,7 +455,7 @@
       "borderColor": "#b92266",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/dts-hd.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/dts-hd-ma-4.png?raw=true",
       "isEnabled": true,
       "groupId": "ga"
     },
