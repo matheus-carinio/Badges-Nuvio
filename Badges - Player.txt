@@ -282,7 +282,7 @@
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/remux.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/remux-2.png?raw=true",
       "isEnabled": true,
       "groupId": "gq"
     },
@@ -306,7 +306,7 @@
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/web-dl.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/web-dl-2.png?raw=true",
       "isEnabled": true,
       "groupId": "gq"
     },
@@ -318,7 +318,7 @@
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/webrip.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/webrip-2.png?raw=true",
       "isEnabled": true,
       "groupId": "gq"
     },
@@ -373,7 +373,7 @@
     {
       "id": "v-hdr10plus",
       "name": "HDR10+",
-      "pattern": "(?i)^(?!.*\\b(?:dv|dovi|dolby[ ._-]?vision)\\b)(?=.*\\bhdr\\s*10\\s*(?:\\+|plus|p)(?=\\W|$))",
+      "pattern": "(?i)^(?!.*\\b(?:dv|dovi|dolby[\\s._-]?vision)\\b)(?=.*\\bhdr[\\s._-]*10[\\s._-]*(?:\\+|plus|p)(?=\\W|$))",
       "tagColor": "#00000000",
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
@@ -385,7 +385,7 @@
     {
       "id": "v-hdr10",
       "name": "HDR10",
-      "pattern": "(?i)^(?!.*\\b(?:dv|dovi|dolby[ ._-]?vision)\\b)(?!.*\\bhdr\\s*10\\s*(?:\\+|plus|p)(?=\\W|$))(?=.*\\bhdr\\s*10(?!\\s*(?:\\+|plus|p)(?=\\W|$)))",
+      "pattern": "(?i)^(?!.*\\b(?:dv|dovi|dolby[\\s._-]?vision)\\b)(?!.*\\bhdr[\\s._-]*10[\\s._-]*(?:\\+|plus|p)(?=\\W|$))(?=.*\\bhdr[\\s._-]*10(?![\\s._-]*(?:\\+|plus|p)(?=\\W|$)))",
       "tagColor": "#00000000",
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
@@ -397,7 +397,7 @@
     {
       "id": "v-hdr",
       "name": "HDR",
-      "pattern": "(?i)^(?!.*\\b(?:dv|dovi|dolby[ ._-]?vision)\\b)(?!.*\\bhdr\\s*10\\s*(?:\\+|plus|p)\\b)(?!.*\\bhdr\\s*10\\b)(?=.*\\bhdr\\b).*",
+      "pattern": "(?i)^(?!.*\\b(?:dv|dovi|dolby[\\s._-]?vision)\\b)(?!.*\\bhdr[\\s._-]*10(?:[\\s._-]*(?:\\+|plus|p))?(?=\\W|$))(?=.*\\bhdr\\b).*",
       "tagColor": "#00000000",
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
@@ -409,7 +409,7 @@
     {
       "id": "v-sdr",
       "name": "SDR",
-      "pattern": "(?i)^(?=.*(?:\\.(?:mkv|mp4|avi|mov|m4v|ts)\\b|\\b(?:x264|x265|xvid|h[ ._-]?264|h[ ._-]?265|hevc|avc|web[-_. ]?dl|webrip|blu[-_. ]?ray|bd[-_. ]?remux|bdremux|remux|bdrip|bdmux|dvd|dvdrip|hdtv|uhd|4k)\\b))(?!.*(?:^|[^A-Za-z0-9])(?:dovi|dv|dolby[ ._-]?vision|hdr10(?:\\+|plus|p)?|hdr[ ._-]?10[ ._-]?(?:\\+|plus|p)?|hdr|hlg)(?=$|[^A-Za-z0-9])).*$",
+      "pattern": "(?i)^(?=.*\\bsdr\\b)(?!.*(?:^|[^A-Za-z0-9])(?:dovi|dv|dolby[\\s._-]?vision|hdr[\\s._-]*10(?:[\\s._-]*(?:\\+|plus|p))?|hdr|hlg)(?=$|[^A-Za-z0-9])).*$",
       "tagColor": "#00000000",
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
@@ -517,7 +517,7 @@
     {
       "id": "b-emsdcn",
       "name": "AAC",
-      "pattern": "(?i)^(?=.*(?:\\.(?:mkv|mp4|avi|mov|m4v|ts)\\b|\\b(?:x264|x265|xvid|h[ ._-]?264|h[ ._-]?265|hevc|avc|web[-_. ]?dl|webrip|blu[-_. ]?ray|bd[-_. ]?remux|bdremux|remux|bdrip|bdmux|dvd|dvdrip|hdtv|uhd|4k)\\b))(?!.*(?:^|[^A-Za-z0-9])(?:(?:atmos|truehd|ddp|dts|flac|opus)(?:\\b|[0-9])|dd[0-9]\\b|(?:e[-_. ]?)?ac[-_. ]?3\\b|dd\\+|dolby[ ._-]?digital\\+)).*$",
+      "pattern": "(?i)^(?=.*\\baac\\b)(?!.*(?:^|[^A-Za-z0-9])(?:(?:truehd|ddp|flac|opus)(?:\\b|[0-9])|dts(?!\\s*[-_.:]?\\s*x(?:\\b|[0-9]))(?:\\b|[0-9])|dd[0-9]\\b|(?:e[-_. ]?)?ac[-_. ]?3\\b|dd\\+|dolby[ ._-]?digital\\+)).*$",
       "tagColor": "#00000000",
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFFFF",
