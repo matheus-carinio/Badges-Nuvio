@@ -510,7 +510,7 @@
     {
       "id": "b-emsdcn",
       "name": "AAC",
-      "pattern": "(?i)^(?=.*\\baac\\b)(?!.*(?:^|[^A-Za-z0-9])(?:(?:atmos|truehd|ddp|dts|flac|opus)(?:\\b|[0-9])|dd[0-9]\\b|(?:e[-_. ]?)?ac[-_. ]?3\\b|dd\\+|dolby[ ._-]?digital\\+))(?=.*(?:\\.(?:mkv|mp4|avi|mov|m4v|ts)\\b|\\b(?:x264|x265|xvid|h[ ._-]?264|h[ ._-]?265|hevc|avc|web[-_. ]?dl|webrip|blu[-_. ]?ray|bd[-_. ]?remux|bdremux|remux|bdrip|bdmux|dvd|dvdrip|hdtv|uhd|4k)\\b)).*$",
+      "pattern": "(?i)^(?=.*\baac\b)(?!.*(?:^|[^A-Za-z0-9])(?:(?:truehd|ddp|flac|opus)(?:\b|[0-9])|dts(?!\s*[-_.:]?\s*x(?:\b|[0-9]))(?:\b|[0-9])|dd[0-9]\b|(?:e[-_. ]?)?ac[-_. ]?3\b|dd\+|dolby[ ._-]?digital\+)).*$",
       "tagColor": "#b92266",
       "borderColor": "#b92266",
       "textColor": "#FFFFFFFF",
