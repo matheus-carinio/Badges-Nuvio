@@ -239,7 +239,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/remux-2.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/remux-4.png?raw=true",
       "isEnabled": true,
       "groupId": "gq"
     },
@@ -263,7 +263,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/web-dl-2.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/web-dl-v2.png?raw=true",
       "isEnabled": true,
       "groupId": "gq"
     },
@@ -275,7 +275,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/webrip-2.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/webrip-3.png?raw=true",
       "isEnabled": true,
       "groupId": "gq"
     },
