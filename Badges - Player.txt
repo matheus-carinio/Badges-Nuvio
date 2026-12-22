@@ -306,7 +306,7 @@
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/web-dl-v2.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/web-dl-v4.png?raw=true",
       "isEnabled": true,
       "groupId": "gq"
     },
@@ -570,7 +570,7 @@
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/hevc.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/hevc-2.png?raw=true",
       "isEnabled": true,
       "groupId": "gco"
     },
@@ -582,7 +582,7 @@
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/avc.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/avc-2.png?raw=true",
       "isEnabled": true,
       "groupId": "gco"
     },
@@ -594,7 +594,7 @@
       "borderColor": "#a1a1a1",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://github.com/matheus-carinio/Badges---Nuvio/blob/main/av1.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/av1-2.png?raw=true",
       "isEnabled": true,
       "groupId": "gco"
     }
