@@ -239,7 +239,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/remux-4.png?raw=true",
+      "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/remux-8.png?raw=true",
       "isEnabled": true,
       "groupId": "gq"
     },
