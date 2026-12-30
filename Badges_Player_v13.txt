@@ -115,7 +115,7 @@
       "textColor": "#FFFFFFFF",
       "tagStyle": "bordered",
       "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/special-criterion-edition.png?raw=true",
-      "isEnabled": true,
+      "isEnabled": false,
       "groupId": "g-dsr22e"
     },
     {
@@ -151,7 +151,7 @@
       "textColor": "#FFFFFFFF",
       "tagStyle": "bordered",
       "imageURL": "https://github.com/matheus-carinio/Badges-Nuvio/blob/main/special-hybrid-version.png?raw=true",
-      "isEnabled": true,
+      "isEnabled": false,
       "groupId": "g-dsr22e"
     },
     {
